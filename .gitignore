@@ -1,0 +1,6 @@
+node_modules/
+dist/
+# ビルド時に scripts/copy-assets.mjs が用意する大きなファイル
+public/mediapipe/
+public/models/
+.DS_Store
